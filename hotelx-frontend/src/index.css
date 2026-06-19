@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+@import "tailwindcss";
+
+/* Tailwind v4 ko batana hai ki manual button se dark mode chalaye */
+@custom-variant dark (&:is(.dark *));
+
+@theme {
+  --color-obsidian: #0B0F19;
+  --color-cyber-cyan: #00F0FF;
+  --color-electric-violet: #8A2BE2;
+  --color-pearl-snow: #F8FAFC;
+  --color-royal-indigo: #4338CA;
+  --color-emerald-success: #10B981;
+  --color-alpha-crimson: #DC2626;
+  --font-sans: "Inter", sans-serif;
+}
+
+/* Cinematic Theme Transitions - Smooth Fade */
+body {
+  background-color: var(--color-pearl-snow);
+  color: #0f172a; 
+  font-family: var(--font-sans);
+  transition: background-color 0.5s ease-in-out, color 0.5s ease-in-out;
+}
+
+/* Dark Mode Background System */
+.dark body {
+  background-color: var(--color-obsidian);
+  color: #f1f5f9; 
+}

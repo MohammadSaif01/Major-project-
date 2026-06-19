@@ -1,0 +1,27 @@
+Bhai, yeh rahe tumhare teeno testing accounts ke IDs aur Passwords. Inka use karke tum apne naye UI components ko live check kar sakte ho:
+
+### 🔑 System Login Credentials
+
+**1. Root Master Admin (System Owner)**
+
+* **Email:** `admin@hotelx.ai`
+* **Password:** `saif@2026`
+* *(Isse tumhara naya `AdminConsole` component khulega jisme Revenue graphs, System Health, aur Live Server Logs load honge.)*
+
+---
+
+**2. Operations Manager (Property Desk)**
+
+* **Email:** `manager@hotelx.ai`
+* **Password:** `staff@2026`
+* *(Isse login karne par tumhara `ManagerDesk` khulega, jahan Room Status Grid aur Live Housekeeping Alerts ka system dikhega.)*
+
+---
+
+**3. Premium Guest (Customer App View)**
+
+* **Email:** `user@hotelx.ai`
+* **Password:** `user@2026`
+* *(Isse tumhara luxury `GuestPortal` khulega, jisme NFC Smart Key, Smart Wallet, aur In-Room Dining ke options load honge.)*
+
+Ek-ek karke in teeno IDs se login karo aur dekho kaise interface turant apne role ke hisab se switch hota hai! 🚀🔥
